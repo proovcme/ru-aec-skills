@@ -1,6 +1,6 @@
 # RU AEC Skills
 
-48 скиллов для помощи ИИ-агенту в архитектурно-строительном и инженерном проектировании в Российской Федерации: нормативная основа, исходные данные, расчётные процессы, BIM/CAD-координация, проверка и выпуск документации.
+49 скиллов для помощи ИИ-агенту в архитектурно-строительном и инженерном проектировании в Российской Федерации: нормативная основа, исходные данные, расчётные процессы, BIM/CAD-координация, проверка и выпуск документации.
 
 Это текстовые рабочие инструкции, а не расчётная программа, библиотека семейств или плагин управления Revit. Для работы с моделью агенту отдельно нужны доступ к приложению и подходящие инструменты. Наличие скилла не предоставляет этот доступ.
 
@@ -23,7 +23,7 @@
 Если доступен встроенный `skill-installer`, отправьте ему:
 
 ```text
-$skill-installer Установи все 48 скиллов из репозитория
+$skill-installer Установи все 49 скиллов из репозитория
 https://github.com/proovcme/ru-aec-skills
 Каждая папка верхнего уровня с SKILL.md — отдельный скилл.
 Сохрани их рядом, вместе с references и agents.
@@ -41,7 +41,7 @@ https://github.com/proovcme/ru-aec-skills
    git clone https://github.com/proovcme/ru-aec-skills.git
    ```
 
-2. В своём проекте создайте `.agents/skills` и скопируйте туда **все 48 папок с `SKILL.md`**, включая их содержимое. Не копируйте `.git`. Перед заменой существующих одноимённых папок сохраните их отдельно и сравните изменения.
+2. В своём проекте создайте `.agents/skills` и скопируйте туда **все 49 папок с `SKILL.md`**, включая их содержимое. Не копируйте `.git`. Перед заменой существующих одноимённых папок сохраните их отдельно и сравните изменения.
 3. Итоговый путь должен иметь вид `.agents/skills/hvac-define-design-basis/SKILL.md`, а не `.agents/skills/ru-aec-skills/hvac-define-design-basis/SKILL.md`.
 4. Откройте проект в Codex и проверьте, что нужный скилл доступен. Не держите разные версии одного скилла одновременно в проектном и пользовательском каталогах.
 
@@ -113,7 +113,7 @@ $operate-autocad-via-bimwright Оформи лист в нативном DWG ч�
 | [apply-eskd-spds-to-drawings](apply-eskd-spds-to-drawings/SKILL.md) | Выбор ЕСКД/СПДС, актуальная нормативная база, формы, УГО и CAD-нормоконтроль. |
 | [operate-autocad-via-bimwright](operate-autocad-via-bimwright/SKILL.md) | Безопасное создание и проверка нативных DWG через `bimwright/dwg-mcp`, включая блоки и листы. |
 
-### Отопление, вентиляция и кондиционирование — 14
+### Отопление, вентиляция и кондиционирование — 15
 
 | Скилл | Назначение |
 | --- | --- |
@@ -121,6 +121,7 @@ $operate-autocad-via-bimwright Оформи лист в нативном DWG ч�
 | [hvac-select-system-strategy](hvac-select-system-strategy/SKILL.md) | Сравнение концепций отопления, вентиляции и кондиционирования. |
 | [hvac-calculate-heating-loads](hvac-calculate-heating-loads/SKILL.md) | Теплопотери и расчётные нагрузки отопления. |
 | [hvac-design-hydronic-heating](hvac-design-hydronic-heating/SKILL.md) | Водяное отопление, приборы, гидравлические контуры и регулирование. |
+| [hvac-design-chiller-fan-coil](hvac-design-chiller-fan-coil/SKILL.md) | Схемы холодоснабжения, подбор чиллеров и фэнкойлов, гидравлика и автоматика. |
 | [hvac-calculate-room-airflows](hvac-calculate-room-airflows/SKILL.md) | Воздухообмен помещений и воздушный баланс. |
 | [hvac-design-general-ventilation](hvac-design-general-ventilation/SKILL.md) | Общеобменные системы, воздухораспределение и трассировка. |
 | [hvac-design-industrial-ventilation](hvac-design-industrial-ventilation/SKILL.md) | Местные отсосы и вентиляция производств и складов. |
